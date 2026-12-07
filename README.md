@@ -361,3 +361,17 @@ API communication, and database integration.
 <br>Through this project, the development process provides practical experience in connecting system design concepts with actual software
 
 implementation.
+
+<br><h2>8. Future Improvements</h2>
+
+• Integrate online payment services.
+
+• Add automated order notifications.
+
+• Improve sales reports and analytics.
+
+• Enhance system security and access control.
+
+• Improve performance and scalability.
+
+• Support additional book categories and languages.
